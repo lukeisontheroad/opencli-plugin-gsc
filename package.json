@@ -1,0 +1,32 @@
+{
+  "name": "opencli-plugin-gsc",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Google Search Console as CLI - errors, indexing, performance via logged-in Chrome",
+  "license": "MIT",
+  "author": "Lukas Schönbächler",
+  "homepage": "https://github.com/lukeisontheroad/opencli-plugin-gsc#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukeisontheroad/opencli-plugin-gsc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lukeisontheroad/opencli-plugin-gsc/issues"
+  },
+  "keywords": [
+    "opencli",
+    "opencli-plugin",
+    "google-search-console",
+    "search-console",
+    "seo",
+    "indexing",
+    "core-web-vitals",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.8.6"
+  }
+}

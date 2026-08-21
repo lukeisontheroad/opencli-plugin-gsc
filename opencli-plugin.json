@@ -1,0 +1,6 @@
+{
+  "name": "gsc",
+  "version": "0.1.0",
+  "description": "Google Search Console as CLI - errors, indexing, performance via logged-in Chrome",
+  "opencli": ">=1.8.6"
+}
